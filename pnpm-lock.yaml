@@ -332,7 +332,7 @@ importers:
     optionalDependencies:
       isolated-vm:
         specifier: ^7.0.2
-        version: 7.0.2
+        version: 7.0.3
 
 packages:
 
@@ -2696,8 +2696,8 @@ packages:
   isexe@2.0.0:
     resolution: {integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==}
 
-  isolated-vm@7.0.2:
-    resolution: {integrity: sha512-Z1sYxpptGyGiKblG16EJEdP5x9/68C6AuqFFsewnrxlwSlrTLHKqtRMogOjcYZ0f8/cijMaRi+XwiHVQ1+uG+g==}
+  isolated-vm@7.0.3:
+    resolution: {integrity: sha512-rX7NyDsaIr7EHFUB0p3zU7r5x2qPb+o2OiMaShzu4i7gNhrics2VsgbFsk8SuwBlR3Fkb/s7aqcOhILG2YH0Eg==}
     engines: {node: '>=24.0.0'}
 
   jiti@2.7.0:
@@ -5958,7 +5958,7 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  isolated-vm@7.0.2:
+  isolated-vm@7.0.3:
     dependencies:
       node-gyp-build: 4.8.4
     optional: true
