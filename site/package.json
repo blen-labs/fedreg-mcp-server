@@ -16,17 +16,17 @@
     "og": "node scripts/render-og.mjs"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.10",
-    "@astrojs/starlight": "^0.43.1",
-    "@fontsource-variable/geist": "^5.3.0",
-    "@fontsource-variable/geist-mono": "^5.3.0",
-    "@fontsource/geist": "^5.3.0",
-    "@fontsource/instrument-serif": "^5.3.0",
-    "astro": "^7.4.13",
-    "prettier": "^3.10.1",
-    "satori": "^0.63.2",
-    "sharp": "^0.35.5",
-    "starlight-links-validator": "^0.27.0",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/starlight": "^0.43.3",
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@fontsource/geist": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "astro": "^7.5.2",
+    "prettier": "^3.10.3",
+    "satori": "^0.66.0",
+    "sharp": "^0.35.6",
+    "starlight-links-validator": "^0.27.2",
     "starlight-llms-txt": "^0.12.0"
   }
 }
